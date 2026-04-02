@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HộiThảoHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-left">
+                <span class="logo">Bảng điều khiển hội thảo</span>
+                <nav>
+                    <a href="#">Trang chủ</a>
+                    <a href="#">Danh sách</a>
+                    <a href="#">Giới thiệu</a>
+                </nav>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="Tìm kiếm...">
+                <button class="btn-search">Tìm</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="content-header">
+                <h2>Bảng điều khiển hội thảo</h2>
+                <button id="btnOpenModal" class="btn-add">+ Thêm mới</button>
+            </div>
+
+            <table id="employeeTable">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Diễn giả</th>
+                        <th>Email</th>
+                        <th>Ngày tổ chức</th>
+                        <th>Địa điểm</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    </tbody>
+            </table>
+        </main>
+    </div>
+
+    <div id="employeeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Thêm hội thảo mới</h3>
+                <span class="close-btn">&times;</span>
+            </div>
+            <form id="employeeForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Tên hội thảo</label>
+                        <input type="text" id="fullName" required maxlength="30">
+                        <small class="error" id="nameError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                        <small class="error" id="emailError"></small>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Ngày tổ chức</label>
+                        <input type="text" id="phone" required>
+                        <small class="error" id="phoneError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Tên diễn giả</label>
+                        <input type="text" id="fullName" required maxlength="30">
+                        <small class="error" id="nameError"></small>
+                    </div>
+                </div>
+
+                    <div class="form-group">
+                        <label>Địa điểm</label>
+                        <input type="text" id="fullName" required maxlength="30">
+                        <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-save">Lưu</button>
+                    <button type="button" class="btn-cancel" id="btnCancel">Hủy</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
